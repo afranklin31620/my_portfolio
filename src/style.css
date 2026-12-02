@@ -12,7 +12,6 @@ body {
     display: flex;
     justify-content: flex-start;
     align-items: stretch;
-    margin: 5px;
     box-sizing: border-box;
     /* Keeps total height strictly 70px */
     background-color: red;
@@ -20,8 +19,6 @@ body {
 
 .nav_bar ul {
     display: flex;
-    align-items: stretch;
-    justify-content: center;
     flex: 1;
     list-style: none;
     margin: 0;
@@ -40,13 +37,6 @@ body {
     padding-top: 20px;
     text-align: center;
     flex: 1;
-    background: linear-gradient(to right, black, rgb(114, 114, 114), transparent 50%);
-    background-size: 200% 100%;
-    background-position: right;
-    transition: background-position 0.5s ease-in, color 0.5s ease-in;
+    margin: 0;
     color: aliceblue;
-}
-
-.nav_bar li:hover {
-    background-position: left;
 }
