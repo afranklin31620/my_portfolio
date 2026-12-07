@@ -1,42 +1,146 @@
 body {
-    width: 100%;
-    height: 100vh;
-    background-image: linear-gradient(to bottom right, antiquewhite, rgb(230, 205, 117));
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-.nav_bar {
-    height: 70px;
-    display: flex;
-    justify-content: flex-start;
-    align-items: stretch;
-    box-sizing: border-box;
-    /* Keeps total height strictly 70px */
-    background-color: red;
-}
-
-.nav_bar ul {
-    display: flex;
-    flex: 1;
-    list-style: none;
-    margin: 0;
     background-color: black;
-    border-radius: 15px;
-
-}
-
-
-.nav_bar a {
-    color: white;
-    text-decoration: none;
-}
-
-.nav_bar li {
-    padding-top: 20px;
-    text-align: center;
-    flex: 1;
+    min-height: 100vh;
     margin: 0;
-    color: aliceblue;
+    /* Removes default browser spacing that causes unwanted scrollbars */
+    padding-top: 20px;
+    /* Optional: keeps elements from touching the exact screen edge */
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    /* Pushes #intro to the top and #portfolio_pic to the bottom */
+}
+
+#intro {
+    display: flex;
+    flex-direction: row;
+    padding-top: 10px;
+    justify-content: space-between;
+    background-color: rgb(15, 15, 15);
+    margin-top: 50px;
+    max-width: 100vw;
+    animation: fade-in-bio reverse both;
+    animation-timeline: view();
+    animation-range: exit;
+}
+
+#first_chunk {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    font-family: Monospace;
+    border: 1px solid red;
+    max-width: 60%;
+}
+
+#first_chunk blockquote {
+    animation: slide_in_from_left 3s ease-out backwards;
+}
+
+#second_chunk {
+    padding: 5px;
+    margin-bottom: 30px;
+    margin-right: 50px;
+    background-color: rgb(48, 48, 48);
+    color: rgb(154, 163, 168);
+    justify-self: flex-start;
+    align-self: flex-end;
+    border: 1px solid blue;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    width: 300px;
+}
+
+#second_chunk h2,
+#second_chunk p {
+    animation: slide_in_from_right 3s ease-out backwards;
+    font-family: Monospace;
+
+}
+
+#first_quote strong {
+    color: green;
+}
+
+
+@keyframes slide_in_from_left {
+    0% {
+        transform: translateX(-100vw);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slide_in_from_right {
+    0% {
+        transform: translateX(200vw);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+#about_me {
+    width: 100%;
+    /* Avoids horizontal scrollbars caused by 100vw */
+    min-height: 200px;
+    /* Lets the box grow with your text instead of overflowing */
+    background-color: rgb(15, 15, 15);
+    color: white;
+    margin-top: 200px;
+    margin-bottom: 400px;
+    /* Gives you room to scroll #bio up into view */
+    display: flex;
+    outline: 2px solid red;
+    /* 'both' keeps it invisible & scaled down before entering */
+    animation: fade-in-bio linear both;
+    animation-timeline: view();
+    /* Starts as soon as #bio enters the bottom, finishes when fully inside */
+    animation-range: entry;
+}
+
+#about_me h1 {
+    padding: 50px;
+}
+
+
+@keyframes fade-in-bio {
+    0% {
+        opacity: 0;
+    }
+
+    90% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+#bio {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: rgb(25, 25, 25);
+    flex: 1;
+    min-width: 0;
+}
+
+
+#bio p {
+    font-family: monospace;
+    padding-left: 10px;
 }
