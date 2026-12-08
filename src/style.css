@@ -11,6 +11,7 @@ body {
     /* Pushes #intro to the top and #portfolio_pic to the bottom */
 }
 
+
 header {
     width: 100%;
     max-width: 1200px;
@@ -115,17 +116,15 @@ header li {
 }
 
 
-#about_me {
-
+.container {
     width: 100%;
-    max-width: 800px;
-    max-height: 400px;
-
+    max-height: 500px;
+    min-height: 250px;
+    max-width: 1200px;
     /* Lets the box grow with your text instead of overflowing */
     background-color: rgb(15, 15, 15);
     color: white;
     margin-top: 200px;
-    margin-bottom: 400px;
     /* Gives you room to scroll #bio up into view */
     display: flex;
     /* 'both' keeps it invisible & scaled down before entering */
@@ -135,7 +134,19 @@ header li {
     animation-range: entry;
 }
 
+#about_me {
+    align-self: flex-start;
+}
+
 #about_me h1 {
+    padding: 50px;
+}
+
+#projects {
+    align-self: flex-end;
+}
+
+#projects h1 {
     padding: 50px;
 }
 
@@ -154,7 +165,7 @@ header li {
     }
 }
 
-#bio {
+.sub_container {
     display: flex;
     align-items: center;
     flex-direction: column;
@@ -162,11 +173,104 @@ header li {
     margin: 10px;
     border-radius: 10px;
     background-color: rgb(25, 25, 25);
-
 }
 
 
 #bio p {
     font-family: monospace;
     padding-left: 10px;
+}
+
+#projects {
+    margin-right: 10px;
+    margin-bottom: 100px;
+}
+
+#project_list {
+    width: 100%;
+    max-height: 200px;
+    text-align: center;
+    align-items: center;
+    justify-self: center;
+    margin-right: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#project_list ul {
+    list-style: none;
+    /* Fixes the rightward shift */
+    margin: 0;
+}
+
+#project_list li {
+    display: none;
+    text-decoration: none;
+    color: rgb(168, 166, 166);
+}
+
+.nav_btn {
+    align-self: center;
+    background: transparent;
+    color: white;
+    border: none;
+}
+
+#projects a {
+    display: block;
+    /* Allows width and margin: 0 auto to work */
+    width: fit-content;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: rgb(14, 21, 23);
+    text-decoration: none;
+    color: rgb(202, 200, 200);
+    border-radius: 10px;
+}
+
+#projects h2 {
+    margin: 0;
+    /* Removes extra default spacing inside the link box */
+}
+
+/* Main Contact Section */
+#contact_list {
+    max-width: 1000px;
+    margin: auto;
+    height: fit-content;
+    margin-top: 200px;
+    margin-bottom: 10px;
+    flex-direction: column;
+}
+
+#contact_list h1 {
+    text-align: center;
+}
+
+#contact_info {
+    width: 50%;
+    height: 100px;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+#contact_info ul {
+    list-style: none;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 0;
+}
+
+#contact_info li {
+    width: 100%;
+    flex: 1;
+}
+
+#contact_info img:hover {
+    transform: scale(1.2);
 }

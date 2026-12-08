@@ -31,9 +31,9 @@
             <p>I like to wear many hats, #1 break/fix enthusiast</p>
         </div>
     </div>
-    <div id="about_me">
+    <div id="about_me" class="container">
         <h1>About Me</h1>
-        <div id="bio">
+        <div class="sub_container" id="bio">
             <p>Hi I'm Andrew Franklin, a Senior Infrastructure Engineer.</p>
             <p>I got into computer science because as a kid I thought knowing how to code meant I could grow up to
                 become a
@@ -49,8 +49,59 @@
                 abilities to have are <strong>availability</strong> and <strong>adaptability</strong></p>
         </div>
     </div>
-
-
+    <div id="projects" class="container">
+        <h1>Projects</h1>
+        <button class="nav_btn" id="prev_btn">&lt;</button>
+        <div id="project_list" class="sub_container">
+            <ul>
+                <li>
+                    <a href="https://github.com/afranklin31620/flame_evader">
+                        <h2>Flame Evader</h2>
+                    </a>
+                    <p>A simple javascript game where you try to avoid the incoming flames for as long as you
+                        can!</p>
+                </li>
+                <li>
+                    <a href="https://github.com/afranklin31620/TicTacToe">
+                        <h2>Tac-Tac-Toe</h2>
+                    </a>
+                    <p>A simple tic-tac-toe game that you can play with a friend on the same computer</p>
+                </li>
+                <li>
+                    <a href="https://github.com/afranklin31620/BallGame">
+                        <h2>BallGame</h2>
+                    </a>
+                    <p>Still underway...</p>
+                </li>
+            </ul>
+        </div>
+        <button class="nav_btn" id="next_btn">&gt;</button>
+    </div>
+    <div id="contact_list" class="container">
+        <h1>Contact</h1>
+        <div id="contact_info" class="sub_container">
+            <ul>
+                <li>
+                    <a href="https://www.linkedin.com/in/andrew-franklin-604123223/">
+                        <img src="https://cdn-icons-png.magnific.com/256/1384/1384046.png?semt=ais_white_label"
+                            width="30px" alt="LinkedIn">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/afranklin31620">
+                        <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="30px" alt="">
+                    </a>
+                </li>
+                <li>
+                    <a href="mailto:afranklin31520@gmail.com">
+                        <img src="https://www.shareicon.net/download/2015/12/22/691446_email_512x512.png" width="30px"
+                            alt="">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <script src="script.js" type="module"></script>
 </body>
 
 </html>
