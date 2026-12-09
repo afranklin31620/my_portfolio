@@ -39,6 +39,8 @@ header li {
     font-size: 1;
 }
 
+@media (max-width: 600px) {}
+
 #intro {
     display: flex;
     flex-direction: row;
@@ -287,4 +289,227 @@ header li {
 
 #contact_info img:hover {
     transform: scale(1.2);
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+   ========================================= */
+
+@media screen and (max-width: 600px) {
+
+    /* GENERAL */
+    body {
+        width: 100%;
+        min-height: 100vh;
+        overflow-x: hidden;
+        box-sizing: border-box;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+
+    /* HEADER / NAVIGATION */
+    header {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    header ul {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        gap: 5px;
+        width: 100%;
+    }
+
+    header li {
+        width: auto;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+
+    /* INTRO SECTION */
+    #intro {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        max-width: 100%;
+        margin-top: 70px;
+        padding: 10px;
+        gap: 15px;
+    }
+
+    #first_chunk {
+        width: 100%;
+        max-width: 100%;
+        padding: 10px;
+    }
+
+    #second_chunk {
+        width: 100%;
+        max-width: 100%;
+        margin: 10px 0;
+        padding: 10px;
+        align-self: center;
+    }
+
+    #first_chunk blockquote,
+    #second_chunk h2,
+    #second_chunk p {
+        max-width: 100%;
+        overflow-wrap: break-word;
+    }
+
+
+    /* MAIN CONTAINERS */
+    .container {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        min-height: 250px;
+        max-height: none;
+        height: auto;
+        margin-top: 50px;
+        padding: 10px;
+    }
+
+
+    /* ABOUT ME */
+    #about_me {
+        width: 100%;
+        align-self: auto;
+    }
+
+    #about_me h1 {
+        padding: 20px;
+    }
+
+    #bio p {
+        padding: 10px;
+        overflow-wrap: break-word;
+    }
+
+
+    /* PROJECTS */
+    #projects {
+        width: 100%;
+        align-self: auto;
+        margin-right: 0;
+        margin-bottom: 30px;
+    }
+
+    #projects h1 {
+        padding: 20px;
+    }
+
+    #project_list {
+        width: 100%;
+        max-height: none;
+        margin: 0;
+        padding: 10px;
+    }
+
+    #project_list ul {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+
+    /* CONTACT SECTION */
+    #contact_list {
+        width: 100%;
+        max-width: 100%;
+        margin-top: 50px;
+        margin-bottom: 30px;
+        padding: 10px;
+    }
+
+    #contact_info {
+        width: 90%;
+        max-width: 100%;
+        height: auto;
+        padding: 10px;
+    }
+
+    #contact_info ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+        padding: 0;
+    }
+
+    #contact_info li {
+        width: auto;
+        flex: 1 1 60px;
+    }
+
+
+    /* ANIMATIONS */
+    #first_chunk blockquote,
+    #second_chunk h2,
+    #second_chunk p {
+        animation-duration: 1s;
+    }
+
+    @keyframes slide_in_from_left {
+        0% {
+            transform: translateX(-30px);
+            opacity: 0;
+        }
+
+        100% {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+
+    @keyframes slide_in_from_right {
+        0% {
+            transform: translateX(30px);
+            opacity: 0;
+        }
+
+        100% {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+
+}
+
+
+/* =========================================
+   EXTRA SMALL PHONES
+   ========================================= */
+
+@media screen and (max-width: 380px) {
+
+    header li {
+        font-size: 10px;
+    }
+
+    #first_chunk {
+        padding: 8px;
+    }
+
+    #second_chunk {
+        padding: 8px;
+    }
+
+    #about_me h1,
+    #projects h1 {
+        padding: 15px;
+    }
+
 }
