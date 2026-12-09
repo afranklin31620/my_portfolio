@@ -18,6 +18,10 @@ header {
     margin: auto;
     padding: 0 20px;
     box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+    /* Changed from 100% to a unitless number */
 }
 
 header ul {
@@ -123,6 +127,11 @@ header li {
     max-width: 1200px;
     /* Lets the box grow with your text instead of overflowing */
     background-color: rgb(15, 15, 15);
+    clip-path: polygon(0% 0%,
+            100% 0%,
+            100% 85%,
+            95% 100%,
+            0% 100%);
     color: white;
     margin-top: 200px;
     /* Gives you room to scroll #bio up into view */
@@ -144,6 +153,11 @@ header li {
 
 #projects {
     align-self: flex-end;
+    clip-path: polygon(0% 0%,
+            100% 0%,
+            100% 100%,
+            5% 100%,
+            0% 85%);
 }
 
 #projects h1 {
@@ -238,10 +252,9 @@ header li {
 /* Main Contact Section */
 #contact_list {
     max-width: 1000px;
-    margin: auto;
     height: fit-content;
-    margin-top: 200px;
-    margin-bottom: 10px;
+    margin-top: 100px;
+    margin-bottom: 40px;
     flex-direction: column;
 }
 
@@ -253,6 +266,7 @@ header li {
     width: 50%;
     height: 100px;
     margin: 0 auto;
+    background-color: rgb(189, 189, 189);
     justify-content: center;
 }
 
