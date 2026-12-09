@@ -49,10 +49,6 @@ header li {
     background-color: rgb(15, 15, 15);
     margin-top: 50px;
     max-width: 1200px;
-
-    animation: fade-in-bio reverse both;
-    animation-timeline: view();
-    animation-range: exit;
 }
 
 #first_chunk {
